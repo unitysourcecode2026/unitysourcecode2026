@@ -1,16 +1,28 @@
-## Hi there 👋
+# Unity Source Code
 
-<!--
-**unitysourcecode2026/unitysourcecode2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Helping developers learn Unity through complete game projects, source code examples, and practical tutorials.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I share Unity development resources, project breakdowns, and learning materials for beginners and intermediate game developers.
+
+🌐 Website:
+https://unitysourcecode.net
+
+📚 Unity Tutorials:
+https://unitysourcecode.net/blog
+
+🎮 Complete Unity Projects:
+https://unitysourcecode.net/products/games
+
+## What You'll Find
+
+- Unity Game Source Code
+- Mobile Game Projects
+- Unity Tutorials
+- C# Programming Examples
+- Game Development Guides
+
+## Connect
+
+Website: https://unitysourcecode.net
